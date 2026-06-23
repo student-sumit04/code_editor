@@ -1,0 +1,11 @@
+{
+  "name": "online-code-editor",
+  "version": "1.0.0",
+  "description": "Browser-based IDE with a local code execution API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "BSD-3-Clause"
+}

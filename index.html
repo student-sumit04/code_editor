@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Online Code Editor</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="src-noconflict/ace.js" charset="utf-8"></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <h1>Online Code Editor</h1>
+        </div>
+        <div class="actions">
+          <label class="field compact" for="language">
+            <span>Language</span>
+            <select id="language">
+              <option value="javascript">JavaScript</option>
+              <option value="python">Python</option>
+              <option value="cpp">C++</option>
+              <option value="c">C</option>
+              <option value="java">Java</option>
+            </select>
+          </label>
+          <button id="runButton" type="button">Run</button>
+        </div>
+      </header>
+
+      <section class="workspace" aria-label="Code editor workspace">
+        <div class="editor-pane">
+          <div class="pane-header">
+            <span>Editor</span>
+            <span id="statusText">Ready</span>
+          </div>
+          <div id="editor"></div>
+        </div>
+
+        <aside class="side-pane">
+          <label class="field" for="stdin">
+            <span>Input</span>
+            <textarea id="stdin" spellcheck="false" placeholder="Optional stdin"></textarea>
+          </label>
+
+          <section class="output-panel" aria-live="polite">
+            <div class="pane-header">
+              <span>Output</span>
+              <span id="durationText">0 ms</span>
+            </div>
+            <pre id="output">Run code to see results here.</pre>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <script src="texteditor.js"></script>
+  </body>
+</html>
